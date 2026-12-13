@@ -1,0 +1,23 @@
+{
+  "name": "ball-knowledge",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-07",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "HUB", "class_name": "Hub" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }],
+  "observability": {
+    "enabled": true,
+    "traces": { "enabled": true }
+  }
+}

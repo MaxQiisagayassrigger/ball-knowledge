@@ -1,0 +1,2 @@
+# Optional: lets the AI referee use xAI. Without it the game falls back to Workers AI.
+XAI_API_KEY=
