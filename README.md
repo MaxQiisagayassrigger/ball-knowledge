@@ -32,6 +32,8 @@ The AI referee that judges described answers uses Workers AI, or xAI if you put 
 
 Answer banks are built from [Wikidata](https://www.wikidata.org) (CC0); the numbers after `#` in the banks are Wikidata item ids.
 
+All the prompts and answers are also published as a standalone dataset, with a small matching library: [Open Answer Lists](https://github.com/MaxQiisagayassrigger/open-answer-lists).
+
 ## Contributing
 
 Contributions are welcome: bug fixes, features, art, sound and ideas. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, or open an issue to say hi.
