@@ -25,7 +25,7 @@ Small, focused pull requests get reviewed fastest. For anything big, open an iss
 - New prompts and categories
 - Translations of the interface
 - Difficulty tuning for the tiers
-- Accessibility: screen reader labels, larger text option
+- A larger-text option for readability
 
 Issues labelled **good first issue** are picked for newcomers.
 
